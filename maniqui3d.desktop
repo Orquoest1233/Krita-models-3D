@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=maniqui3d
+X-Python-2-Compatible=false
+Name=Maniquí 3D
+Comment=Referencia 3D articulada para posar y pasar al lienzo
