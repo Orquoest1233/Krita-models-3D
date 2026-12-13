@@ -109,7 +109,7 @@ La lógica (matemáticas, esqueleto, escena) está separada de la interfaz, así
 ## Licencia
 
 <!-- Elige una licencia (MIT, GPL-3.0...) y añade el archivo LICENSE -->
-Pendiente de definir. Añade aquí la licencia de tu proyecto.
+GNU GENERAL PUBLIC LICENSE.
 
 ## Autor
 
