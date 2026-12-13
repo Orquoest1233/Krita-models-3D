@@ -43,8 +43,9 @@ Está escrito en Python puro, sin dependencias externas. Funciona con **PyQt5 y 
 
 1. Descarga este repositorio (**Code → Download ZIP**) o clónalo.
 2. En Krita abre **Configuración → Administrar recursos → Abrir carpeta de recursos**.
-3. Entra en la carpeta `pykrita` (si no existe, créala).
-4. Copia dentro de `pykrita`:
+3. Entra en la carpeta `pykrita`. 
+4. %APPDATA%\krita\pykrita
+5. Copia dentro de `pykrita`:
    - la carpeta `maniqui3d/`
    - el archivo `maniqui3d.desktop`
 
@@ -59,10 +60,10 @@ Está escrito en Python puro, sin dependencias externas. Funciona con **PyQt5 y 
        ├── nucleo/
        └── ui/
    ```
-5. Reinicia Krita.
-6. Ve a **Configuración → Configurar Krita → Administrador de scripts de Python** y activa **Maniquí 3D**.
-7. Reinicia Krita otra vez.
-8. Abre el panel desde **Configuración → Paneles → Maniquí 3D**.
+6. Reinicia Krita.
+7. Ve a **Configuración → Configurar Krita → Administrador de scripts de Python** y activa **Maniquí 3D**.
+8. Reinicia Krita otra vez.
+9. Abre el panel desde **Configuración → Paneles → Maniquí 3D**.
 
 ## Uso rápido
 
@@ -112,7 +113,7 @@ Pendiente de definir. Añade aquí la licencia de tu proyecto.
 
 ## Autor
 
-Creado por **[tu nombre / usuario de GitHub]**.
+Creado por **[orquoest]**.
 
 
 
