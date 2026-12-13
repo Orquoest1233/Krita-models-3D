@@ -113,7 +113,7 @@ GNU GENERAL PUBLIC LICENSE.
 
 ## Autor
 
-Creado por **[@Orquoest](https://github.com/Orquoest1233]**.
+Creado por **[https://github.com/Orquoest1233]**.
 
 
 
